@@ -42,7 +42,6 @@ public class DispositivoSeguro {
         return activo;
     }
 
-
-
-
+    public DispositivoSeguro() {
+    }
 }
